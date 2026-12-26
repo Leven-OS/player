@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Media Player
+Name[cs]=Přehrávač
+Comment=Play videos and music
+Comment[cs]=Přehrávání videa a hudby
+Keywords=movie;music;song;video;
+Keywords[cs]=film;hudba;písnička;video;
+Icon=multimedia-video-player
+Exec=leven-player %U
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/mpeg;video/ogg;audio/mpeg;audio/flac;audio/ogg;audio/x-vorbis+ogg;audio/x-opus+ogg;audio/mp4;audio/x-wav;audio/wav;audio/aac;
+Categories=Qt;AudioVideo;Audio;Video;Player;
+StartupNotify=true
