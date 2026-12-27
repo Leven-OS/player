@@ -141,7 +141,7 @@ AppWindow {
                 main: !Player.hasFile; backdrop: Tokens.button
                 hintLabel: Player.error !== "" ? qsTr("Open another file…") : qsTr("Open file…")
                 onTapped: selection.open()
-                TextLabel { id: openLabel; anchors.centerIn: parent; text: parent.parent.hintLabel; color: parent.parent.main ? Tokens.onFill : Tokens.text }
+                TextLabel { id: openLabel; anchors.centerIn: parent; text: parent.parent.hintLabel; color: parent.parent.main ? Tokens.fillText : Tokens.text }
             }
         }
     }

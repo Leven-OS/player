@@ -37,7 +37,7 @@ SheetColor {
             IconButton { anchors.verticalCenter: parent.verticalCenter; character: "previous"; hintLabel: qsTr("Previous"); enabled: Player.hasPrevious || Player.pos > 0; onTapped: Player.previous() }
             IconButton {
                 width: Tokens.sizeMenuRow; height: width
-                main: true; tint: Tokens.onFill; extent: Tokens.iconGlyph
+                main: true; tint: Tokens.fillText; extent: Tokens.iconGlyph
                 enabled: Player.error === ""
                 character: Player.isPlaying ? "paused" : "play"; hintLabel: Player.isPlaying ? qsTr("Pause") : qsTr("Play")
                 onTapped: Player.playPause()
