@@ -2,6 +2,8 @@
 
 Video and music player. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Player](docs/screenshot.png)
+
 ## What it does
 - Video and music with a queue, shuffle and repeat
 - Subtitles and sound tracks, playback speed
