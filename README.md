@@ -2,6 +2,8 @@
 
 Video and music player. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Player](docs/screenshot.png)
+
 ## What it does
 - Video and music with a queue, shuffle and repeat
 - Subtitles and sound tracks, playback speed
@@ -18,6 +20,15 @@ Translations are in `translations/` folders; texts in code are English.
 
 ## Depends on
 [design](https://github.com/Leven-OS/design) (elements and colours), [platform](https://github.com/Leven-OS/platform) (build recipes).
+
+## Install
+Ubuntu 26.04. Download `leven-player` from [Releases](https://github.com/Leven-OS/player/releases) and `leven-design` from [design](https://github.com/Leven-OS/design/releases), then:
+
+```bash
+sudo apt install ./leven-design_*.deb ./leven-player_*.deb
+```
+
+Flatpak: not yet: it would work, but libmpv and its codecs are not in the Flatpak runtime and are not bundled yet.
 
 ## Build and test
 Ubuntu 26.04 with Qt 6 and KF6.
